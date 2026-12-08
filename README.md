@@ -111,14 +111,6 @@ Os nomes dos modelos do Gemini mudam com frequência. Se aparecer erro de modelo
 - A busca das fontes é feita separadamente da busca que alimenta a resposta, então a lista de `fontes` pode trazer trechos que a resposta não usou.
 - Não há autenticação nem limite de uso nos endpoints.
 
-## Próximos passos
-
-- [ ] Upload de arquivos pela API
-- [ ] Persistir os vetores com PostgreSQL + pgvector (Docker)
-- [ ] Limite mínimo de similaridade nas fontes
-- [ ] Testes automatizados
-- [ ] Interface web simples
-
 ## Autor
 
 **Lucas Silva Santos**
